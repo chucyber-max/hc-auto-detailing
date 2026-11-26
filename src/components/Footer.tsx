@@ -1,7 +1,6 @@
 import React from "react";
 import Image from "next/image";
 import { Phone, Mail, MapPin, Clock, ExternalLink } from "lucide-react";
-import { FacebookIcon } from "./BrandIcons";
 
 export default function Footer() {
   return (
@@ -21,10 +20,10 @@ export default function Footer() {
                 />
               </div>
               <div>
-                <span className="text-base font-black tracking-wider text-white uppercase font-sans">
+                <span className="text-base font-extrabold tracking-tight text-white uppercase">
                   HC AUTO DETAILING
                 </span>
-                <span className="block text-[11px] font-mono text-[#0284C7]">
+                <span className="block text-xs font-medium text-[#0284C7]">
                   Chăm Xe Toàn Diện - Chuẩn Detailing
                 </span>
               </div>
@@ -34,53 +33,53 @@ export default function Footer() {
               Trung tâm chăm sóc và phục hồi xe ô tô chuyên sâu tại Phúc Yên, Phú Thọ. Cam kết 100% hóa chất chính hãng Koch-Chemie (Đức), E-SHIELD và HG Chemical.
             </p>
 
-            <div className="flex flex-wrap gap-2 text-[11px] font-mono">
-              <span className="px-2 py-0.5 bg-[#141519] border border-[#27272A] text-zinc-300">
-                Koch-Chemie (DE)
+            <div className="flex flex-wrap gap-2 text-xs font-medium">
+              <span className="px-2.5 py-1 bg-[#141519] border border-[#27272A] text-zinc-300 rounded-sm">
+                Koch-Chemie (Đức)
               </span>
-              <span className="px-2 py-0.5 bg-[#141519] border border-[#27272A] text-zinc-300">
-                E-SHIELD (USA)
+              <span className="px-2.5 py-1 bg-[#141519] border border-[#27272A] text-zinc-300 rounded-sm">
+                E-SHIELD
               </span>
-              <span className="px-2 py-0.5 bg-[#141519] border border-[#27272A] text-zinc-300">
+              <span className="px-2.5 py-1 bg-[#141519] border border-[#27272A] text-zinc-300 rounded-sm">
                 HG Chemical
               </span>
             </div>
           </div>
 
           {/* Quick Links (3 cols) */}
-          <div className="lg:col-span-3 space-y-3 font-mono">
-            <h4 className="text-xs font-bold text-white uppercase tracking-wider">
+          <div className="lg:col-span-3 space-y-3">
+            <h4 className="text-xs font-bold text-white uppercase tracking-wide">
               Danh Mục Điều Hướng
             </h4>
-            <ul className="space-y-1.5 text-xs text-zinc-400">
+            <ul className="space-y-2 text-xs text-zinc-400">
               <li>
                 <a href="#dich-vu" className="hover:text-white transition-colors">
-                  → Bảng Dịch Vụ Kỹ Thuật
+                  • Bảng Dịch Vụ Chi Tiết
                 </a>
               </li>
               <li>
                 <a href="#doi-tac" className="hover:text-white transition-colors">
-                  → Đối Tác Hóa Chất Chính Hãng
+                  • Đối Tác Hóa Chất Chính Hãng
                 </a>
               </li>
               <li>
                 <a href="#quy-trinh" className="hover:text-white transition-colors">
-                  → Quy Trình 5 Bước Thi Công
+                  • Quy Trình 5 Bước Thi Công
                 </a>
               </li>
               <li>
                 <a href="#thu-vien" className="hover:text-white transition-colors">
-                  → Thư Viện Hình Ảnh Thực Tế
+                  • Thư Viện Hình Ảnh Thực Tế
                 </a>
               </li>
               <li>
                 <a href="#cam-ket" className="hover:text-white transition-colors">
-                  → 4 Cam Kết Vàng Về Chất Lượng
+                  • 4 Cam Kết Vàng Về Chất Lượng
                 </a>
               </li>
               <li>
                 <a href="#lien-he" className="hover:text-white transition-colors">
-                  → Bản Đồ Chỉ Đường & Liên Hệ
+                  • Bản Đồ Chỉ Đường &amp; Liên Hệ
                 </a>
               </li>
             </ul>
@@ -88,10 +87,10 @@ export default function Footer() {
 
           {/* Contact Details (4 cols) */}
           <div className="lg:col-span-4 space-y-3">
-            <h4 className="text-xs font-bold text-white uppercase tracking-wider font-mono">
+            <h4 className="text-xs font-bold text-white uppercase tracking-wide">
               Thông Tin Liên Hệ
             </h4>
-            <ul className="space-y-2 text-xs">
+            <ul className="space-y-2.5 text-xs">
               <li className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-[#0284C7] shrink-0 mt-0.5" />
                 <span className="text-zinc-300">
@@ -102,7 +101,7 @@ export default function Footer() {
                 <Phone className="w-4 h-4 text-[#0284C7] shrink-0" />
                 <a
                   href="tel:0869105786"
-                  className="font-bold text-white hover:text-[#0284C7] transition-colors font-mono"
+                  className="font-bold text-white hover:text-[#0284C7] transition-colors"
                 >
                   0869 105 786 (Zalo / Hotline)
                 </a>
@@ -111,7 +110,7 @@ export default function Footer() {
                 <Mail className="w-4 h-4 text-[#0284C7] shrink-0" />
                 <a
                   href="mailto:hcauto2025@gmail.com"
-                  className="text-zinc-300 hover:text-white transition-colors font-mono"
+                  className="text-zinc-300 hover:text-white transition-colors"
                 >
                   hcauto2025@gmail.com
                 </a>
@@ -127,7 +126,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom Rights */}
-        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-zinc-500 font-mono">
+        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-zinc-500">
           <div>
             © 2025 - 2026 HC Auto Detailing Studio. All rights reserved.
           </div>

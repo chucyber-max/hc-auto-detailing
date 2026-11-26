@@ -9,11 +9,11 @@ export default function Gallery() {
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 pb-6 border-b border-[#27272A] gap-4">
           <div>
-            <div className="text-xs font-mono font-bold uppercase tracking-widest text-[#0284C7] mb-2 flex items-center gap-2">
+            <div className="text-xs font-bold uppercase tracking-wide text-[#0284C7] mb-2 flex items-center gap-2">
               <Camera className="w-3.5 h-3.5 text-[#0284C7]" />
-              THỰC TẾ THI CÔNG TẠI STUDIO
+              <span>THỰC TẾ THI CÔNG TẠI STUDIO</span>
             </div>
-            <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight uppercase">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight uppercase">
               HÌNH ẢNH HOÀN THIỆN DETAILING
             </h2>
           </div>
@@ -24,7 +24,7 @@ export default function Gallery() {
 
         {/* 5-Item Bento Grid Layout */}
         <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4 auto-rows-[240px] sm:auto-rows-[280px]">
-          {/* Item 1: Large Featured - Paint Correction (2 cols, 2 rows on desktop) */}
+          {/* Item 1: Large Featured - Paint Correction */}
           <div className="md:col-span-2 lg:col-span-2 md:row-span-2 relative rounded-lg overflow-hidden border border-[#27272A] group bg-[#141519]">
             <Image
               src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=1200&q=80"
@@ -34,17 +34,17 @@ export default function Gallery() {
               className="object-cover group-hover:scale-105 transition-transform duration-500 opacity-85 group-hover:opacity-100"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#0A0A0C] via-[#0A0A0C]/40 to-transparent" />
-            <div className="absolute top-4 left-4 px-2.5 py-1 bg-[#0A0A0C]/90 border border-[#27272A] text-xs font-mono text-zinc-300 uppercase tracking-wider rounded-sm">
-              PAINT CORRECTION
+            <div className="absolute top-4 left-4 px-2.5 py-1 bg-[#0A0A0C]/90 border border-[#27272A] text-xs font-semibold text-zinc-200 uppercase rounded-sm">
+              Hiệu chỉnh sơn
             </div>
             <div className="absolute bottom-5 left-5 right-5">
-              <span className="text-xs font-mono text-[#0284C7] font-semibold block mb-1">
-                Kỹ thuật 3 bước
+              <span className="text-xs text-[#0284C7] font-bold block mb-1">
+                Quy trình đánh bóng 3 bước
               </span>
               <h3 className="text-lg sm:text-xl font-bold text-white leading-tight">
-                Hiệu Chỉnh Bề Mặt Sơn & Xóa Vết Quầng Hologram
+                Hiệu Chỉnh Bề Mặt Sơn &amp; Xóa Vết Quầng Hologram
               </h3>
-              <p className="text-xs text-zinc-300 mt-1 line-clamp-2">
+              <p className="text-xs sm:text-sm text-zinc-300 mt-1 line-clamp-2">
                 Loại bỏ 95% vết xước mạng nhện, phục hồi độ trong và phản chiếu ánh sáng như gương cho lớp sơn bóng nguyên bản.
               </p>
             </div>
@@ -60,14 +60,14 @@ export default function Gallery() {
               className="object-cover group-hover:scale-105 transition-transform duration-500 opacity-85 group-hover:opacity-100"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#0A0A0C] via-[#0A0A0C]/40 to-transparent" />
-            <div className="absolute top-3 left-3 px-2 py-0.5 bg-[#0A0A0C]/90 border border-[#27272A] text-[10px] font-mono text-zinc-300 uppercase rounded-sm">
-              WHEEL & RIM CARE
+            <div className="absolute top-3 left-3 px-2.5 py-0.5 bg-[#0A0A0C]/90 border border-[#27272A] text-[11px] font-semibold text-zinc-200 uppercase rounded-sm">
+              Chăm sóc mâm xe
             </div>
             <div className="absolute bottom-4 left-4 right-4">
               <h3 className="text-sm font-bold text-white leading-snug">
-                Tẩy Mạt Sắt & Dưỡng Lazang
+                Tẩy Mạt Sắt &amp; Dưỡng Lazang
               </h3>
-              <p className="text-[11px] text-zinc-400 mt-0.5 line-clamp-1">
+              <p className="text-xs text-zinc-400 mt-0.5 line-clamp-1">
                 Làm sạch sâu bụi phanh cháy khét.
               </p>
             </div>
@@ -83,14 +83,14 @@ export default function Gallery() {
               className="object-cover group-hover:scale-105 transition-transform duration-500 opacity-85 group-hover:opacity-100"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#0A0A0C] via-[#0A0A0C]/40 to-transparent" />
-            <div className="absolute top-3 left-3 px-2 py-0.5 bg-[#0A0A0C]/90 border border-[#27272A] text-[10px] font-mono text-zinc-300 uppercase rounded-sm">
-              LEATHER CARE
+            <div className="absolute top-3 left-3 px-2.5 py-0.5 bg-[#0A0A0C]/90 border border-[#27272A] text-[11px] font-semibold text-zinc-200 uppercase rounded-sm">
+              Chăm sóc da ghế
             </div>
             <div className="absolute bottom-4 left-4 right-4">
               <h3 className="text-sm font-bold text-white leading-snug">
-                Phục Hồi & Dưỡng Da Ghế
+                Phục Hồi &amp; Dưỡng Da Ghế
               </h3>
-              <p className="text-[11px] text-zinc-400 mt-0.5 line-clamp-1">
+              <p className="text-xs text-zinc-400 mt-0.5 line-clamp-1">
                 Làm mềm và chống nứt da cao cấp.
               </p>
             </div>
@@ -106,20 +106,20 @@ export default function Gallery() {
               className="object-cover group-hover:scale-105 transition-transform duration-500 opacity-85 group-hover:opacity-100"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#0A0A0C] via-[#0A0A0C]/40 to-transparent" />
-            <div className="absolute top-3 left-3 px-2 py-0.5 bg-[#0A0A0C]/90 border border-[#27272A] text-[10px] font-mono text-zinc-300 uppercase rounded-sm">
-              SNOW FOAM WASH
+            <div className="absolute top-3 left-3 px-2.5 py-0.5 bg-[#0A0A0C]/90 border border-[#27272A] text-[11px] font-semibold text-zinc-200 uppercase rounded-sm">
+              Rửa bọt tuyết
             </div>
             <div className="absolute bottom-4 left-4 right-4">
               <h3 className="text-sm font-bold text-white leading-snug">
                 Rửa Chi Tiết Bọt Tuyết
               </h3>
-              <p className="text-[11px] text-zinc-400 mt-0.5 line-clamp-1">
+              <p className="text-xs text-zinc-400 mt-0.5 line-clamp-1">
                 Hóa chất pH trung tính bảo vệ lớp sơn.
               </p>
             </div>
           </div>
 
-          {/* Item 5: Ceramic Hydrophobic Coating (Span 1 col) */}
+          {/* Item 5: Ceramic Hydrophobic Coating */}
           <div className="relative rounded-lg overflow-hidden border border-[#27272A] group bg-[#141519]">
             <Image
               src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1200&q=80"
@@ -129,14 +129,14 @@ export default function Gallery() {
               className="object-cover group-hover:scale-105 transition-transform duration-500 opacity-85 group-hover:opacity-100"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#0A0A0C] via-[#0A0A0C]/40 to-transparent" />
-            <div className="absolute top-3 left-3 px-2 py-0.5 bg-[#0A0A0C]/90 border border-[#27272A] text-[10px] font-mono text-zinc-300 uppercase rounded-sm">
-              CERAMIC COATING
+            <div className="absolute top-3 left-3 px-2.5 py-0.5 bg-[#0A0A0C]/90 border border-[#27272A] text-[11px] font-semibold text-zinc-200 uppercase rounded-sm">
+              Phủ Ceramic 9H
             </div>
             <div className="absolute bottom-4 left-4 right-4">
               <h3 className="text-sm font-bold text-white leading-snug">
                 Phủ Ceramic 9H E-SHIELD
               </h3>
-              <p className="text-[11px] text-zinc-400 mt-0.5 line-clamp-1">
+              <p className="text-xs text-zinc-400 mt-0.5 line-clamp-1">
                 Hiệu ứng lá sen và độ sâu bóng gương.
               </p>
             </div>

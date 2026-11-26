@@ -15,12 +15,12 @@ export default function LocationMap() {
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 pb-6 border-b border-[#27272A] gap-4">
           <div>
-            <div className="text-xs font-mono font-bold uppercase tracking-widest text-[#0284C7] mb-2 flex items-center gap-2">
+            <div className="text-xs font-bold uppercase tracking-wide text-[#0284C7] mb-2 flex items-center gap-2">
               <MapPin className="w-3.5 h-3.5 text-[#0284C7]" />
-              ĐỊA CHỈ STUDIO & HƯỚNG DẪN ĐƯỜNG ĐI
+              <span>ĐỊA CHỈ STUDIO &amp; HƯỚNG DẪN ĐƯỜNG ĐI</span>
             </div>
-            <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight uppercase">
-              VỊ TRÍ & LIÊN HỆ TRỰC TIẾP
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight uppercase">
+              VỊ TRÍ &amp; LIÊN HỆ TRỰC TIẾP
             </h2>
           </div>
           <p className="text-xs sm:text-sm text-zinc-400 max-w-md font-normal leading-relaxed">
@@ -33,7 +33,7 @@ export default function LocationMap() {
           <div className="lg:col-span-5 bg-[#141519] border border-[#27272A] rounded-lg p-6 sm:p-7 flex flex-col justify-between">
             <div className="space-y-6">
               <div>
-                <span className="text-xs font-mono text-[#0284C7] uppercase font-bold tracking-wider">
+                <span className="text-xs text-[#0284C7] uppercase font-bold tracking-wide">
                   THÔNG TIN TIẾP NHẬN
                 </span>
                 <h3 className="text-lg font-bold text-white mt-1">
@@ -43,11 +43,11 @@ export default function LocationMap() {
 
               {/* Address */}
               <div className="flex items-start gap-3.5 pt-4 border-t border-[#27272A]">
-                <div className="w-8 h-8 rounded-sm bg-[#0A0A0C] border border-[#27272A] flex items-center justify-center text-[#0284C7] shrink-0 mt-0.5">
+                <div className="w-9 h-9 rounded-sm bg-[#0A0A0C] border border-[#27272A] flex items-center justify-center text-[#0284C7] shrink-0 mt-0.5">
                   <MapPin className="w-4 h-4" />
                 </div>
                 <div>
-                  <div className="text-[10px] font-mono uppercase text-zinc-500">
+                  <div className="text-[11px] font-medium uppercase text-zinc-500">
                     Địa chỉ workshop
                   </div>
                   <p className="text-xs sm:text-sm font-semibold text-white mt-0.5 leading-snug">
@@ -58,14 +58,14 @@ export default function LocationMap() {
 
               {/* Working Hours */}
               <div className="flex items-start gap-3.5 pt-4 border-t border-[#27272A]">
-                <div className="w-8 h-8 rounded-sm bg-[#0A0A0C] border border-[#27272A] flex items-center justify-center text-emerald-400 shrink-0 mt-0.5">
+                <div className="w-9 h-9 rounded-sm bg-[#0A0A0C] border border-[#27272A] flex items-center justify-center text-emerald-400 shrink-0 mt-0.5">
                   <Clock className="w-4 h-4" />
                 </div>
                 <div>
-                  <div className="text-[10px] font-mono uppercase text-zinc-500">
+                  <div className="text-[11px] font-medium uppercase text-zinc-500">
                     Giờ làm việc
                   </div>
-                  <p className="text-xs sm:text-sm font-bold text-emerald-400 mt-0.5">
+                  <p className="text-sm sm:text-base font-bold text-emerald-400 mt-0.5">
                     07:30 - 18:30
                   </p>
                   <span className="text-xs text-zinc-400 block mt-0.5">
@@ -76,16 +76,16 @@ export default function LocationMap() {
 
               {/* Hotline / Zalo */}
               <div className="flex items-start gap-3.5 pt-4 border-t border-[#27272A]">
-                <div className="w-8 h-8 rounded-sm bg-[#0A0A0C] border border-[#27272A] flex items-center justify-center text-[#0284C7] shrink-0 mt-0.5">
+                <div className="w-9 h-9 rounded-sm bg-[#0A0A0C] border border-[#27272A] flex items-center justify-center text-[#0284C7] shrink-0 mt-0.5">
                   <Phone className="w-4 h-4" />
                 </div>
                 <div>
-                  <div className="text-[10px] font-mono uppercase text-zinc-500">
-                    Hotline & Zalo
+                  <div className="text-[11px] font-medium uppercase text-zinc-500">
+                    Hotline &amp; Zalo
                   </div>
                   <a
                     href="tel:0869105786"
-                    className="text-base sm:text-lg font-bold font-mono text-white hover:text-[#0284C7] transition-colors mt-0.5 block"
+                    className="text-base sm:text-lg font-bold text-white hover:text-[#0284C7] transition-colors mt-0.5 block"
                   >
                     0869 105 786
                   </a>
@@ -94,16 +94,16 @@ export default function LocationMap() {
 
               {/* Email */}
               <div className="flex items-start gap-3.5 pt-4 border-t border-[#27272A]">
-                <div className="w-8 h-8 rounded-sm bg-[#0A0A0C] border border-[#27272A] flex items-center justify-center text-zinc-400 shrink-0 mt-0.5">
+                <div className="w-9 h-9 rounded-sm bg-[#0A0A0C] border border-[#27272A] flex items-center justify-center text-zinc-400 shrink-0 mt-0.5">
                   <Mail className="w-4 h-4" />
                 </div>
                 <div>
-                  <div className="text-[10px] font-mono uppercase text-zinc-500">
+                  <div className="text-[11px] font-medium uppercase text-zinc-500">
                     Thư điện tử
                   </div>
                   <a
                     href="mailto:hcauto2025@gmail.com"
-                    className="text-xs sm:text-sm font-mono text-zinc-300 hover:text-white transition-colors mt-0.5 block"
+                    className="text-xs sm:text-sm font-medium text-zinc-300 hover:text-white transition-colors mt-0.5 block"
                   >
                     hcauto2025@gmail.com
                   </a>
@@ -117,7 +117,7 @@ export default function LocationMap() {
                 href={directionsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-sm bg-[#0284C7] hover:bg-[#0369A1] text-white font-bold text-xs uppercase tracking-wider transition-colors"
+                className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-sm bg-[#0284C7] hover:bg-[#0369A1] text-white font-bold text-xs uppercase tracking-wide transition-colors"
               >
                 <Navigation className="w-3.5 h-3.5" />
                 <span>Chỉ Đường Maps</span>
@@ -127,7 +127,7 @@ export default function LocationMap() {
                 href="https://www.facebook.com/profile.php?id=61578371908119"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-sm bg-[#0A0A0C] hover:bg-[#18191E] text-zinc-200 border border-[#27272A] font-bold text-xs uppercase tracking-wider transition-colors"
+                className="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-sm bg-[#0A0A0C] hover:bg-[#18191E] text-zinc-200 border border-[#27272A] font-bold text-xs uppercase tracking-wide transition-colors"
               >
                 <FacebookIcon className="w-3.5 h-3.5 text-blue-400" />
                 <span>Fanpage</span>
@@ -137,16 +137,16 @@ export default function LocationMap() {
 
           {/* Embedded Google Map (7 cols) */}
           <div className="lg:col-span-7 bg-[#141519] border border-[#27272A] rounded-lg overflow-hidden flex flex-col">
-            <div className="p-3.5 bg-[#18191E] border-b border-[#27272A] flex items-center justify-between text-xs font-mono">
+            <div className="p-3.5 bg-[#18191E] border-b border-[#27272A] flex items-center justify-between text-xs font-medium">
               <span className="text-zinc-300 flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
-                VỊ TRÍ: ĐẦU ĐƯỜNG ĐÔI CHU VĂN AN • PHÚC YÊN
+                <span>Vị trí: Đầu đường đôi Chu Văn An, Phúc Yên</span>
               </span>
               <a
                 href={directionsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[#0284C7] hover:underline flex items-center gap-1"
+                className="text-[#0284C7] hover:underline flex items-center gap-1 font-semibold"
               >
                 <span>Mở bản đồ lớn</span>
                 <ExternalLink className="w-3 h-3" />

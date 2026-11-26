@@ -8,11 +8,14 @@ export default function FloatingContact() {
   const [hovered, setHovered] = useState<string | null>(null);
 
   return (
-    <aside aria-label="Kênh liên hệ nhanh" className="fixed bottom-5 right-4 sm:bottom-6 sm:right-6 z-50 flex flex-col items-end gap-2.5 pointer-events-none">
+    <aside
+      aria-label="Kênh liên hệ nhanh"
+      className="fixed bottom-5 right-4 sm:bottom-6 sm:right-6 z-50 flex flex-col items-end gap-2.5 pointer-events-none"
+    >
       {/* 1. Facebook Button */}
       <div className="relative pointer-events-auto flex items-center gap-2">
         {hovered === "facebook" && (
-          <div className="hidden sm:block px-2.5 py-1 rounded bg-[#141519] border border-[#27272A] text-xs font-mono text-zinc-200 shadow-xl whitespace-nowrap">
+          <div className="hidden sm:block px-3 py-1.5 rounded bg-[#141519] border border-[#27272A] text-xs font-medium text-zinc-200 shadow-xl whitespace-nowrap">
             Fanpage Facebook
           </div>
         )}
@@ -32,7 +35,7 @@ export default function FloatingContact() {
       {/* 2. Zalo Button */}
       <div className="relative pointer-events-auto flex items-center gap-2">
         {hovered === "zalo" && (
-          <div className="hidden sm:block px-2.5 py-1 rounded bg-[#141519] border border-[#27272A] text-xs font-mono text-[#0284C7] shadow-xl whitespace-nowrap">
+          <div className="hidden sm:block px-3 py-1.5 rounded bg-[#141519] border border-[#27272A] text-xs font-semibold text-[#0284C7] shadow-xl whitespace-nowrap">
             Zalo: 0869 105 786
           </div>
         )}
@@ -43,7 +46,7 @@ export default function FloatingContact() {
           onMouseEnter={() => setHovered("zalo")}
           onMouseLeave={() => setHovered(null)}
           aria-label="Chat Zalo: 0869 105 786"
-          className="w-12 h-12 rounded-full bg-[#0068FF] text-white flex items-center justify-center shadow-lg hover:scale-105 active:scale-95 transition-transform font-black text-xs font-mono tracking-tight"
+          className="w-12 h-12 rounded-full bg-[#0068FF] text-white flex items-center justify-center shadow-lg hover:scale-105 active:scale-95 transition-transform font-bold text-xs"
         >
           ZALO
         </a>
@@ -52,7 +55,7 @@ export default function FloatingContact() {
       {/* 3. Phone Call Button */}
       <div className="relative pointer-events-auto flex items-center gap-2">
         {hovered === "phone" && (
-          <div className="hidden sm:block px-2.5 py-1 rounded bg-[#141519] border border-emerald-500/40 text-xs font-mono font-bold text-emerald-400 shadow-xl whitespace-nowrap">
+          <div className="hidden sm:block px-3 py-1.5 rounded bg-[#141519] border border-emerald-500/40 text-xs font-bold text-emerald-400 shadow-xl whitespace-nowrap">
             Hotline: 0869 105 786
           </div>
         )}

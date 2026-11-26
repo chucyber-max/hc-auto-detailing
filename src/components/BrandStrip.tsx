@@ -1,30 +1,28 @@
 import React from "react";
-import { KochChemieBadge, EShieldBadge, HGChemicalBadge } from "./ChemicalBadges";
+import Image from "next/image";
 
 export default function BrandStrip() {
   return (
-    <section id="doi-tac" className="py-16 sm:py-20 bg-[#0E0E12] border-y border-[#27272A]">
+    <section id="doi-tac" className="py-14 sm:py-18 bg-[#0E0E12] border-y border-[#27272A]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 pb-6 border-b border-[#27272A] gap-4">
-          <div>
-            <div className="text-xs font-mono font-bold uppercase tracking-widest text-[#0284C7] mb-2 flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-[#0284C7]"></span>
-              TIÊU CHUẨN HÓA CHẤT & VẬT TƯ QUỐC TẾ
-            </div>
-            <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight uppercase">
-              ĐỐI TÁC HÓA CHẤT CHÍNH HÃNG
-            </h2>
-          </div>
-          <p className="text-xs sm:text-sm text-zinc-400 max-w-md font-normal leading-relaxed">
-            Nói không với xà phòng rửa xe công nghiệp trôi nổi. Toàn bộ chu trình detailing tại HC Auto sử dụng 100% dung dịch chuyên dụng tiêu chuẩn châu Âu.
+        <div className="text-center mb-8">
+          <p className="text-xs sm:text-sm font-bold uppercase tracking-wide text-zinc-400">
+            SỬ DỤNG HÓA CHẤT &amp; VẬT TƯ CHÍNH HÃNG TỪ
           </p>
         </div>
 
-        {/* 3 Technical Chemical Emblems */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <KochChemieBadge />
-          <EShieldBadge />
-          <HGChemicalBadge />
+        {/* Centered White Banner Frame */}
+        <div className="max-w-4xl mx-auto">
+          <div className="bg-white rounded-xl border border-zinc-700/50 shadow-2xl shadow-black/50 p-4 sm:p-6 md:p-8 overflow-hidden">
+            <Image
+              src="/brands-banner.jpg"
+              alt="Đối tác hóa chất chính hãng: E-SHIELD, Koch-Chemie KCx, HG CHEMICAL"
+              width={1200}
+              height={400}
+              className="w-full h-auto object-contain mx-auto"
+              priority
+            />
+          </div>
         </div>
       </div>
     </section>
