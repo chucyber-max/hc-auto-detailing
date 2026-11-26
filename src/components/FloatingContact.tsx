@@ -15,7 +15,7 @@ export default function FloatingContact() {
       {/* 1. Facebook Button */}
       <div className="relative pointer-events-auto flex items-center gap-2">
         {hovered === "facebook" && (
-          <div className="hidden sm:block px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs font-medium text-slate-800 dark:text-slate-200 shadow-xl whitespace-nowrap">
+          <div className="hidden sm:block px-3 py-1.5 rounded-md bg-white border border-zinc-200 text-xs font-medium text-zinc-800 shadow-md whitespace-nowrap">
             Fanpage Facebook
           </div>
         )}
@@ -26,7 +26,7 @@ export default function FloatingContact() {
           onMouseEnter={() => setHovered("facebook")}
           onMouseLeave={() => setHovered(null)}
           aria-label="Nhắn tin qua Facebook Fanpage"
-          className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#1877F2] text-white flex items-center justify-center shadow-lg hover:scale-105 active:scale-95 transition-transform"
+          className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#1877F2] text-white flex items-center justify-center shadow-md hover:scale-105 active:scale-95 transition-transform"
         >
           <FacebookIcon className="w-4 h-4 sm:w-5 sm:h-5 fill-white" />
         </a>
@@ -35,7 +35,7 @@ export default function FloatingContact() {
       {/* 2. Zalo Button */}
       <div className="relative pointer-events-auto flex items-center gap-2">
         {hovered === "zalo" && (
-          <div className="hidden sm:block px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs font-semibold text-sky-600 dark:text-sky-400 shadow-xl whitespace-nowrap">
+          <div className="hidden sm:block px-3 py-1.5 rounded-md bg-white border border-zinc-200 text-xs font-semibold text-sky-600 shadow-md whitespace-nowrap">
             Zalo: 0869 105 786
           </div>
         )}
@@ -46,7 +46,7 @@ export default function FloatingContact() {
           onMouseEnter={() => setHovered("zalo")}
           onMouseLeave={() => setHovered(null)}
           aria-label="Chat Zalo: 0869 105 786"
-          className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#0068FF] text-white flex items-center justify-center shadow-lg hover:scale-105 active:scale-95 transition-transform font-bold text-[10px] sm:text-xs"
+          className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#0068FF] text-white flex items-center justify-center shadow-md hover:scale-105 active:scale-95 transition-transform font-bold text-[10px] sm:text-xs"
         >
           ZALO
         </a>
@@ -55,7 +55,7 @@ export default function FloatingContact() {
       {/* 3. Phone Call Button */}
       <div className="relative pointer-events-auto flex items-center gap-2">
         {hovered === "phone" && (
-          <div className="hidden sm:block px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-emerald-500/40 text-xs font-bold text-emerald-600 dark:text-emerald-400 shadow-xl whitespace-nowrap">
+          <div className="hidden sm:block px-3 py-1.5 rounded-md bg-white border border-emerald-200 text-xs font-bold text-emerald-700 shadow-md whitespace-nowrap">
             Hotline: 0869 105 786
           </div>
         )}
@@ -64,9 +64,9 @@ export default function FloatingContact() {
           onMouseEnter={() => setHovered("phone")}
           onMouseLeave={() => setHovered(null)}
           aria-label="Gọi điện thoại hotline: 0869 105 786"
-          className="relative w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white flex items-center justify-center shadow-xl hover:scale-105 active:scale-95 transition-transform"
+          className="relative w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white flex items-center justify-center shadow-lg hover:scale-105 active:scale-95 transition-transform"
         >
-          <span className="absolute -inset-1 rounded-full bg-emerald-500/30 animate-ping pointer-events-none" />
+          <span className="absolute -inset-1 rounded-full bg-emerald-500/25 animate-ping pointer-events-none" />
           <Phone className="w-4 h-4 sm:w-5 sm:h-5 relative z-10" />
         </a>
       </div>

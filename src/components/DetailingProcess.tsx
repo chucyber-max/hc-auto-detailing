@@ -43,21 +43,23 @@ export default function DetailingProcess() {
   return (
     <section
       id="quy-trinh"
-      className="w-full max-w-full overflow-hidden py-14 sm:py-24 bg-slate-100 dark:bg-[#0D1017] border-b border-slate-200 dark:border-slate-800 transition-colors"
+      className="w-full max-w-full overflow-hidden py-16 sm:py-24 bg-[#09090B] border-b border-zinc-800"
     >
       <div className="max-w-7xl mx-auto px-4 lg:px-8">
         {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 pb-6 border-b border-slate-200 dark:border-slate-800 gap-4">
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 pb-6 border-b border-zinc-800 gap-4">
           <div>
-            <div className="text-xs font-bold uppercase tracking-wide text-sky-600 dark:text-sky-400 mb-2 flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-sky-600 dark:bg-sky-400"></span>
-              <span>TIÊU CHUẨN THI CÔNG TẠI XƯỞNG</span>
+            <div className="flex items-center gap-3 mb-2">
+              <span className="w-5 h-[2px] bg-sky-500 shrink-0" aria-hidden="true" />
+              <span className="text-xs font-semibold uppercase tracking-wide text-sky-400">
+                TIÊU CHUẨN THI CÔNG TẠI XƯỞNG
+              </span>
             </div>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight uppercase">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight uppercase">
               QUY TRÌNH 5 BƯỚC CHUẨN DETAILING
             </h2>
           </div>
-          <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 max-w-md font-normal leading-relaxed">
+          <p className="text-xs sm:text-sm text-zinc-400 max-w-md font-normal leading-relaxed">
             Mỗi chiếc xe được thực hiện theo chu trình khép kín, chăm chút tỉ mỉ và đảm bảo độ hoàn thiện cao nhất từng chi tiết nhỏ.
           </p>
         </div>
@@ -67,39 +69,39 @@ export default function DetailingProcess() {
           {steps.map((item, idx) => (
             <div
               key={idx}
-              className="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-700/80 rounded-xl overflow-hidden flex flex-col justify-between hover:border-sky-500 dark:hover:border-sky-500 shadow-sm dark:shadow-xl transition-all duration-300 group"
+              className="bg-[#121215] border border-zinc-800 rounded-lg overflow-hidden flex flex-col justify-between hover:border-zinc-600 transition-colors group"
             >
               <div>
                 {/* Real Image of step */}
-                <div className="relative aspect-[16/11] w-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
+                <div className="relative aspect-[16/11] w-full bg-zinc-900 overflow-hidden">
                   <Image
                     src={item.image}
                     alt={item.title}
                     fill
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 20vw"
-                    className="object-cover group-hover:scale-105 transition-transform duration-500"
+                    className="object-cover group-hover:scale-105 transition-transform duration-500 opacity-90"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-slate-900/70 via-transparent to-transparent" />
-                  <div className="absolute top-2.5 left-2.5 px-2.5 py-0.5 bg-slate-900/90 border border-slate-700 text-[11px] font-semibold text-white rounded-md">
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#121215] via-transparent to-transparent" />
+                  <div className="absolute top-2.5 left-2.5 px-2.5 py-0.5 bg-[#09090B]/90 border border-zinc-700 text-[11px] font-medium text-zinc-200 rounded">
                     {item.tag}
                   </div>
                 </div>
 
                 {/* Content */}
                 <div className="p-5">
-                  <div className="text-2xl font-extrabold text-sky-600 dark:text-sky-400 mb-2">
+                  <div className="text-2xl font-extrabold text-sky-400 mb-2">
                     {item.step}
                   </div>
-                  <h3 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white mb-2 leading-snug group-hover:text-sky-600 dark:group-hover:text-sky-400 transition-colors">
+                  <h3 className="text-sm sm:text-base font-bold text-white mb-2 leading-snug">
                     {item.title}
                   </h3>
-                  <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed font-normal">
+                  <p className="text-xs text-zinc-400 leading-relaxed font-normal">
                     {item.desc}
                   </p>
                 </div>
               </div>
 
-              <div className="px-5 py-3 bg-slate-50 dark:bg-slate-800/60 border-t border-slate-200 dark:border-slate-700/80 text-xs font-semibold text-slate-500 dark:text-slate-400">
+              <div className="px-5 py-3 bg-[#09090B] border-t border-zinc-800 text-xs font-medium text-zinc-400">
                 Bước {idx + 1} / 5
               </div>
             </div>

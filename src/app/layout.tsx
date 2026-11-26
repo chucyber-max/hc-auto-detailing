@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import { Be_Vietnam_Pro, Plus_Jakarta_Sans } from "next/font/google";
-import { ThemeProvider } from "@/components/ThemeProvider";
 import "./globals.css";
 
 const beVietnamPro = Be_Vietnam_Pro({
@@ -18,7 +17,7 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const viewport: Viewport = {
-  themeColor: "#0a0a0c",
+  themeColor: "#09090b",
   width: "device-width",
   initialScale: 1,
   maximumScale: 5,
@@ -191,7 +190,6 @@ export default function RootLayout({
   return (
     <html
       lang="vi"
-      suppressHydrationWarning
       className={`h-full scroll-smooth ${beVietnamPro.variable} ${plusJakartaSans.variable}`}
     >
       <head>
@@ -201,16 +199,9 @@ export default function RootLayout({
         />
       </head>
       <body
-        className={`${beVietnamPro.className} min-h-full w-full max-w-full overflow-x-hidden flex flex-col bg-slate-50 text-slate-900 dark:bg-[#090B10] dark:text-slate-100 antialiased selection:bg-[#0284C7] selection:text-white transition-colors duration-200`}
+        className={`${beVietnamPro.className} min-h-full w-full max-w-full overflow-x-hidden flex flex-col bg-[#09090B] text-zinc-100 antialiased selection:bg-sky-600 selection:text-white`}
       >
-        <ThemeProvider
-          attribute="class"
-          defaultTheme="dark"
-          enableSystem={false}
-          storageKey="hcauto-theme"
-        >
-          {children}
-        </ThemeProvider>
+        {children}
       </body>
     </html>
   );
