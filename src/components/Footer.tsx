@@ -12,7 +12,7 @@ export default function Footer() {
             <div className="flex items-center gap-3">
               <div className="relative w-12 h-12 rounded-full overflow-hidden border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shrink-0">
                 <Image
-                  src="/logo.jpg"
+                  src="/logo.png"
                   alt="HC Auto Detailing Logo"
                   fill
                   sizes="48px"

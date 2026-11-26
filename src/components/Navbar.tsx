@@ -40,7 +40,7 @@ export default function Navbar() {
           <a href="#" className="flex items-center gap-2 sm:gap-3 group shrink-0 min-w-0">
             <div className="relative w-9 h-9 sm:w-11 sm:h-11 rounded-full overflow-hidden border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-900 shrink-0 shadow-sm">
               <Image
-                src="/logo.jpg"
+                src="/logo.png"
                 alt="HC Auto Detailing Logo"
                 fill
                 sizes="44px"
