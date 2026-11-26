@@ -37,16 +37,14 @@ export default function Navbar() {
         <div className="flex items-center justify-between gap-2 sm:gap-4">
           {/* Logo Brand */}
           <a href="#" className="flex items-center gap-2.5 sm:gap-3 group shrink-0 min-w-0">
-            <div className="relative w-9 h-9 sm:w-10 sm:h-10 rounded-full overflow-hidden border border-zinc-700 bg-zinc-900 shrink-0">
-              <Image
-                src="/logo.png"
-                alt="HC Auto Detailing Logo"
-                fill
-                sizes="40px"
-                className="object-cover group-hover:scale-105 transition-transform duration-300"
-                priority
-              />
-            </div>
+            <Image
+              src="/logo.png"
+              alt="HC Auto Detailing Logo"
+              width={40}
+              height={40}
+              className="w-9 h-9 sm:w-10 sm:h-10 rounded-full object-cover border border-zinc-700 bg-zinc-900 shrink-0 group-hover:scale-105 transition-transform duration-300"
+              priority
+            />
             <div className="flex flex-col min-w-0">
               <span className="text-[13px] sm:text-base font-extrabold tracking-tight text-white uppercase whitespace-nowrap leading-tight">
                 HC AUTO DETAILING

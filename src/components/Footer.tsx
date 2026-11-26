@@ -10,15 +10,13 @@ export default function Footer() {
           {/* Logo & Intro (5 cols) */}
           <div className="lg:col-span-5 space-y-4">
             <div className="flex items-center gap-3">
-              <div className="relative w-11 h-11 rounded-full overflow-hidden border border-zinc-700 bg-zinc-900 shrink-0">
-                <Image
-                  src="/logo.png"
-                  alt="HC Auto Detailing Logo"
-                  fill
-                  sizes="44px"
-                  className="object-cover"
-                />
-              </div>
+              <Image
+                src="/logo.png"
+                alt="HC Auto Detailing Logo"
+                width={44}
+                height={44}
+                className="w-11 h-11 rounded-full object-cover border border-zinc-700 bg-zinc-900 shrink-0"
+              />
               <div>
                 <span className="text-base font-extrabold tracking-tight text-white uppercase">
                   HC AUTO DETAILING
