@@ -111,7 +111,7 @@ export default function ServicesGrid() {
   return (
     <section
       id="dich-vu"
-      className="py-16 sm:py-24 bg-slate-50 dark:bg-[#090B10] border-b border-slate-200 dark:border-slate-800 transition-colors"
+      className="w-full max-w-full overflow-hidden py-14 sm:py-24 bg-slate-50 dark:bg-[#090B10] border-b border-slate-200 dark:border-slate-800 transition-colors"
     >
       <div className="max-w-7xl mx-auto px-4 lg:px-8">
         {/* Header */}
@@ -206,9 +206,9 @@ export default function ServicesGrid() {
               )}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg font-bold text-xs sm:text-sm uppercase tracking-wide text-white bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-400 hover:to-blue-500 shadow-md shadow-sky-500/20 transition-all shrink-0 whitespace-nowrap"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg font-bold text-xs sm:text-sm uppercase tracking-wide text-white bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-400 hover:to-blue-500 shadow-md shadow-sky-500/20 transition-all shrink-0 whitespace-nowrap"
             >
-              <MessageSquare className="w-4 h-4" />
+              <MessageSquare className="w-4 h-4 shrink-0" />
               <span>Nhận báo giá qua Zalo</span>
             </a>
           </div>
@@ -218,14 +218,14 @@ export default function ServicesGrid() {
             {categories[activeTab].services.map((item, sIdx) => (
               <div
                 key={sIdx}
-                className="p-5 sm:px-7 sm:py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white odd:bg-slate-50/70 hover:bg-sky-50/60 dark:bg-slate-800/40 dark:odd:bg-slate-800/60 dark:hover:bg-slate-800 border-l-4 border-l-transparent hover:border-l-sky-500 transition-all duration-200"
+                className="p-4 sm:px-7 sm:py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4 bg-white odd:bg-slate-50/70 hover:bg-sky-50/60 dark:bg-slate-800/40 dark:odd:bg-slate-800/60 dark:hover:bg-slate-800 border-l-4 border-l-transparent hover:border-l-sky-500 transition-all duration-200"
               >
-                <div className="flex items-start gap-4 max-w-2xl">
+                <div className="flex items-start gap-3 sm:gap-4 flex-1 min-w-0 max-w-2xl">
                   <div className="w-7 h-7 rounded-md bg-sky-50 dark:bg-sky-500/20 border border-sky-200 dark:border-sky-500/50 flex items-center justify-center text-sky-600 dark:text-sky-400 shrink-0 mt-0.5">
                     <Check className="w-4 h-4 stroke-[3]" />
                   </div>
-                  <div>
-                    <h4 className="text-base font-semibold text-slate-900 dark:text-white">
+                  <div className="min-w-0 flex-1">
+                    <h4 className="text-sm sm:text-base font-semibold text-slate-900 dark:text-white">
                       {item.name}
                     </h4>
                     <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">
@@ -234,10 +234,10 @@ export default function ServicesGrid() {
                   </div>
                 </div>
 
-                <div className="flex items-center justify-between sm:justify-end shrink-0 pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-200 dark:border-slate-700/60 pl-11 sm:pl-0">
-                  <div className="flex items-center gap-2 sm:flex-col sm:items-end sm:gap-1.5">
+                <div className="flex items-center justify-start sm:justify-end shrink-0 pt-1 sm:pt-0 pl-10 sm:pl-0">
+                  <div className="flex items-center gap-2 sm:flex-col sm:items-end sm:gap-1.5 flex-wrap">
                     <span className="text-[11px] font-medium uppercase text-slate-500 dark:text-slate-400">
-                      Áp dụng dòng xe
+                      Áp dụng:
                     </span>
                     <span className="bg-sky-50 dark:bg-sky-950/80 border border-sky-200 dark:border-sky-500/40 text-sky-700 dark:text-sky-300 px-3 py-1 rounded-full text-xs font-semibold whitespace-nowrap">
                       4 • 5 • 7 Chỗ

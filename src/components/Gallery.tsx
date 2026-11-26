@@ -6,7 +6,7 @@ export default function Gallery() {
   return (
     <section
       id="thu-vien"
-      className="py-16 sm:py-24 bg-slate-50 dark:bg-[#090B10] border-b border-slate-200 dark:border-slate-800 transition-colors"
+      className="w-full max-w-full overflow-hidden py-14 sm:py-24 bg-slate-50 dark:bg-[#090B10] border-b border-slate-200 dark:border-slate-800 transition-colors"
     >
       <div className="max-w-7xl mx-auto px-4 lg:px-8">
         {/* Header */}

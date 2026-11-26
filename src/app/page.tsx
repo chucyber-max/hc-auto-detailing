@@ -12,12 +12,12 @@ import FloatingContact from "@/components/FloatingContact";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900 dark:bg-[#090B10] dark:text-slate-100 flex flex-col selection:bg-[#0284C7] selection:text-white transition-colors duration-200">
+    <div className="min-h-screen w-full max-w-full overflow-x-hidden bg-slate-50 text-slate-900 dark:bg-[#090B10] dark:text-slate-100 flex flex-col selection:bg-[#0284C7] selection:text-white transition-colors duration-200">
       {/* Sticky Top Header Navigation */}
       <Navbar />
 
       {/* Main Content Area */}
-      <main className="flex-1">
+      <main className="flex-1 w-full max-w-full">
         {/* 1. Hero Section */}
         <Hero />
 

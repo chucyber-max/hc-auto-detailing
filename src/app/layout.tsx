@@ -201,7 +201,7 @@ export default function RootLayout({
         />
       </head>
       <body
-        className={`${beVietnamPro.className} min-h-full flex flex-col bg-slate-50 text-slate-900 dark:bg-[#090B10] dark:text-slate-100 antialiased selection:bg-[#0284C7] selection:text-white transition-colors duration-200`}
+        className={`${beVietnamPro.className} min-h-full w-full max-w-full overflow-x-hidden flex flex-col bg-slate-50 text-slate-900 dark:bg-[#090B10] dark:text-slate-100 antialiased selection:bg-[#0284C7] selection:text-white transition-colors duration-200`}
       >
         <ThemeProvider
           attribute="class"

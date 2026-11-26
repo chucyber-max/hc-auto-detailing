@@ -10,7 +10,7 @@ export default function FloatingContact() {
   return (
     <aside
       aria-label="Kênh liên hệ nhanh"
-      className="fixed bottom-5 right-4 sm:bottom-6 sm:right-6 z-50 flex flex-col items-end gap-2.5 pointer-events-none"
+      className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 flex flex-col items-end gap-2 sm:gap-2.5 pointer-events-none"
     >
       {/* 1. Facebook Button */}
       <div className="relative pointer-events-auto flex items-center gap-2">
@@ -26,9 +26,9 @@ export default function FloatingContact() {
           onMouseEnter={() => setHovered("facebook")}
           onMouseLeave={() => setHovered(null)}
           aria-label="Nhắn tin qua Facebook Fanpage"
-          className="w-12 h-12 rounded-full bg-[#1877F2] text-white flex items-center justify-center shadow-lg hover:scale-105 active:scale-95 transition-transform"
+          className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#1877F2] text-white flex items-center justify-center shadow-lg hover:scale-105 active:scale-95 transition-transform"
         >
-          <FacebookIcon className="w-5 h-5 fill-white" />
+          <FacebookIcon className="w-4 h-4 sm:w-5 sm:h-5 fill-white" />
         </a>
       </div>
 
@@ -46,7 +46,7 @@ export default function FloatingContact() {
           onMouseEnter={() => setHovered("zalo")}
           onMouseLeave={() => setHovered(null)}
           aria-label="Chat Zalo: 0869 105 786"
-          className="w-12 h-12 rounded-full bg-[#0068FF] text-white flex items-center justify-center shadow-lg hover:scale-105 active:scale-95 transition-transform font-bold text-xs"
+          className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#0068FF] text-white flex items-center justify-center shadow-lg hover:scale-105 active:scale-95 transition-transform font-bold text-[10px] sm:text-xs"
         >
           ZALO
         </a>
@@ -64,10 +64,10 @@ export default function FloatingContact() {
           onMouseEnter={() => setHovered("phone")}
           onMouseLeave={() => setHovered(null)}
           aria-label="Gọi điện thoại hotline: 0869 105 786"
-          className="relative w-12 h-12 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white flex items-center justify-center shadow-xl hover:scale-105 active:scale-95 transition-transform"
+          className="relative w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white flex items-center justify-center shadow-xl hover:scale-105 active:scale-95 transition-transform"
         >
           <span className="absolute -inset-1 rounded-full bg-emerald-500/30 animate-ping pointer-events-none" />
-          <Phone className="w-5 h-5 relative z-10" />
+          <Phone className="w-4 h-4 sm:w-5 sm:h-5 relative z-10" />
         </a>
       </div>
     </aside>

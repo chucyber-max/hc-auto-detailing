@@ -28,17 +28,17 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-200 ${
+      className={`fixed top-0 left-0 right-0 w-full z-50 transition-all duration-200 ${
         isScrolled
-          ? "bg-white/95 dark:bg-[#090B10]/95 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 py-3 shadow-lg dark:shadow-2xl"
-          : "bg-white/90 dark:bg-[#090B10]/85 backdrop-blur-sm border-b border-slate-200/80 dark:border-slate-800/60 py-3.5"
+          ? "bg-white/95 dark:bg-[#090B10]/95 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 py-2.5 sm:py-3 shadow-lg dark:shadow-2xl"
+          : "bg-white/90 dark:bg-[#090B10]/85 backdrop-blur-sm border-b border-slate-200/80 dark:border-slate-800/60 py-3 sm:py-3.5"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 lg:px-8">
-        <div className="flex items-center justify-between gap-4">
-          {/* Logo Brand (Circular, Single Line) */}
-          <a href="#" className="flex items-center gap-3 group shrink-0">
-            <div className="relative w-10 h-10 sm:w-11 sm:h-11 rounded-full overflow-hidden border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-900 shrink-0 shadow-sm">
+      <div className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-8 w-full">
+        <div className="flex items-center justify-between gap-2 sm:gap-4">
+          {/* Logo Brand (Circular, Compact Single Row on 360px+) */}
+          <a href="#" className="flex items-center gap-2 sm:gap-3 group shrink-0 min-w-0">
+            <div className="relative w-9 h-9 sm:w-11 sm:h-11 rounded-full overflow-hidden border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-900 shrink-0 shadow-sm">
               <Image
                 src="/logo.jpg"
                 alt="HC Auto Detailing Logo"
@@ -48,17 +48,17 @@ export default function Navbar() {
                 priority
               />
             </div>
-            <div className="flex flex-col">
-              <span className="text-sm sm:text-base font-extrabold tracking-tight text-slate-900 dark:text-white uppercase whitespace-nowrap leading-tight">
+            <div className="flex flex-col min-w-0">
+              <span className="text-[13px] sm:text-base font-extrabold tracking-tight text-slate-900 dark:text-white uppercase whitespace-nowrap leading-tight">
                 HC AUTO DETAILING
               </span>
-              <span className="text-[11px] sm:text-xs text-slate-600 dark:text-slate-400 font-medium whitespace-nowrap leading-tight">
+              <span className="text-[10px] sm:text-xs text-slate-600 dark:text-slate-400 font-medium whitespace-nowrap leading-tight">
                 Chăm Sóc Xe Chuyên Nghiệp
               </span>
             </div>
           </a>
 
-          {/* Desktop Navigation Links (Single Row, Generous Spacing) */}
+          {/* Desktop Navigation Links */}
           <nav className="hidden lg:flex items-center gap-5 xl:gap-6">
             {navLinks.map((link) => (
               <a
@@ -71,7 +71,7 @@ export default function Navbar() {
             ))}
           </nav>
 
-          {/* Right Actions: Theme Toggle + Hotline Button */}
+          {/* Desktop Right Actions */}
           <div className="hidden lg:flex items-center gap-3 shrink-0">
             <ThemeToggle />
             <a
@@ -83,12 +83,12 @@ export default function Navbar() {
             </a>
           </div>
 
-          {/* Mobile Controls */}
-          <div className="flex items-center gap-2 lg:hidden shrink-0">
+          {/* Mobile Controls (Fits comfortably on 360px single row) */}
+          <div className="flex items-center gap-1.5 sm:gap-2 lg:hidden shrink-0">
             <ThemeToggle />
             <a
               href="tel:0869105786"
-              className="w-10 h-10 rounded-lg bg-[#0284C7] hover:bg-[#0369A1] text-white flex items-center justify-center shrink-0"
+              className="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-[#0284C7] hover:bg-[#0369A1] text-white flex items-center justify-center shrink-0"
               aria-label="Gọi Hotline"
             >
               <Phone className="w-4 h-4" />
@@ -96,8 +96,8 @@ export default function Navbar() {
             <button
               type="button"
               onClick={() => setIsOpen(!isOpen)}
-              className="w-10 h-10 rounded-lg text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 flex items-center justify-center shrink-0"
-              aria-label="Menu"
+              className="w-9 h-9 sm:w-10 sm:h-10 rounded-lg text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 flex items-center justify-center shrink-0"
+              aria-label="Mở menu điều hướng"
             >
               {isOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
@@ -107,7 +107,7 @@ export default function Navbar() {
 
       {/* Mobile Drawer Menu */}
       {isOpen && (
-        <div className="lg:hidden bg-white dark:bg-[#090B10] border-b border-slate-200 dark:border-slate-800 px-4 pt-3 pb-6 shadow-2xl">
+        <div className="lg:hidden bg-white dark:bg-[#090B10] border-b border-slate-200 dark:border-slate-800 px-4 pt-3 pb-6 shadow-2xl max-h-[calc(100vh-4rem)] overflow-y-auto">
           <div className="flex flex-col space-y-1.5">
             {navLinks.map((link) => (
               <a
@@ -121,7 +121,15 @@ export default function Navbar() {
               </a>
             ))}
 
-            <div className="pt-3 mt-2 border-t border-slate-200 dark:border-slate-800 flex flex-col gap-2">
+            {/* Theme Toggle Row inside Mobile Menu */}
+            <div className="px-3 py-2.5 mt-1 rounded-lg bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-between">
+              <span className="text-sm font-semibold text-slate-700 dark:text-slate-200">
+                Giao diện Sáng / Tối
+              </span>
+              <ThemeToggle />
+            </div>
+
+            <div className="pt-3 mt-2 border-t border-slate-200 dark:border-slate-800 flex flex-col gap-2.5">
               <a
                 href="tel:0869105786"
                 className="w-full flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-[#0284C7] text-white font-bold text-sm whitespace-nowrap"

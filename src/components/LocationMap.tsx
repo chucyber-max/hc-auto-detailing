@@ -11,7 +11,7 @@ export default function LocationMap() {
   return (
     <section
       id="lien-he"
-      className="py-16 sm:py-24 bg-slate-50 dark:bg-[#090B10] transition-colors"
+      className="w-full max-w-full overflow-hidden py-14 sm:py-24 bg-slate-50 dark:bg-[#090B10] transition-colors"
     >
       <div className="max-w-7xl mx-auto px-4 lg:px-8">
         {/* Header */}
@@ -155,7 +155,7 @@ export default function LocationMap() {
               </a>
             </div>
 
-            <div className="w-full">
+            <div className="w-full max-w-full overflow-hidden">
               <iframe
                 title="Bản đồ chỉ đường tới HC Auto Detailing Chu Văn An Phúc Yên"
                 src={mapEmbedUrl}
@@ -165,7 +165,7 @@ export default function LocationMap() {
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="strict-origin-when-cross-origin"
-                className="w-full h-[350px] md:h-[420px] rounded-xl border border-slate-200 dark:border-slate-700"
+                className="w-full max-w-full h-[300px] sm:h-[350px] md:h-[420px] rounded-xl border border-slate-200 dark:border-slate-700 block"
               />
             </div>
 

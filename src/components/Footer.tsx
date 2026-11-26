@@ -4,8 +4,8 @@ import { Phone, Mail, MapPin, Clock, ExternalLink } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="bg-slate-100 dark:bg-[#090B10] border-t border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400 text-xs transition-colors">
-      <div className="max-w-7xl mx-auto px-4 lg:px-8 pt-12 pb-8">
+    <footer className="w-full max-w-full overflow-hidden bg-slate-100 dark:bg-[#090B10] border-t border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400 text-xs transition-colors">
+      <div className="max-w-7xl mx-auto px-4 lg:px-8 pt-12 pb-24 sm:pb-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-12 pb-10 border-b border-slate-200 dark:border-slate-800">
           {/* Logo & Intro (5 cols) */}
           <div className="lg:col-span-5 space-y-4">

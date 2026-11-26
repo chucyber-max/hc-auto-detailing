@@ -5,7 +5,7 @@ export default function BrandStrip() {
   return (
     <section
       id="doi-tac"
-      className="py-14 sm:py-18 bg-slate-100 dark:bg-[#0D1017] border-y border-slate-200 dark:border-slate-800 transition-colors"
+      className="w-full max-w-full overflow-hidden py-14 sm:py-18 bg-slate-100 dark:bg-[#0D1017] border-y border-slate-200 dark:border-slate-800 transition-colors"
     >
       <div className="max-w-7xl mx-auto px-4 lg:px-8">
         <div className="text-center mb-8">
