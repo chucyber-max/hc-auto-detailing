@@ -109,20 +109,23 @@ export default function ServicesGrid() {
   ];
 
   return (
-    <section id="dich-vu" className="py-16 sm:py-24 bg-[#090B10] border-b border-slate-800">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section
+      id="dich-vu"
+      className="py-16 sm:py-24 bg-slate-50 dark:bg-[#090B10] border-b border-slate-200 dark:border-slate-800 transition-colors"
+    >
+      <div className="max-w-7xl mx-auto px-4 lg:px-8">
         {/* Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 pb-6 border-b border-slate-800 gap-4">
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 pb-6 border-b border-slate-200 dark:border-slate-800 gap-4">
           <div>
-            <div className="text-xs font-bold uppercase tracking-wide text-sky-400 mb-2 flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-sky-400"></span>
+            <div className="text-xs font-bold uppercase tracking-wide text-sky-600 dark:text-sky-400 mb-2 flex items-center gap-2">
+              <span className="w-2 h-2 rounded-full bg-sky-600 dark:bg-sky-400"></span>
               <span>DANH MỤC DỊCH VỤ CHI TIẾT</span>
             </div>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight uppercase">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight uppercase">
               DỊCH VỤ CHĂM SÓC XE CHUYÊN SÂU
             </h2>
           </div>
-          <p className="text-xs sm:text-sm text-slate-300 max-w-md font-normal leading-relaxed">
+          <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 max-w-md font-normal leading-relaxed">
             Quy chuẩn chất lượng áp dụng thống nhất cho tất cả các phân khúc: Xe nhỏ (4 chỗ), Xe vừa (5 chỗ) và Xe lớn (7 chỗ).
           </p>
         </div>
@@ -139,7 +142,7 @@ export default function ServicesGrid() {
                 className={`p-4 sm:p-5 rounded-xl text-left border transition-all duration-200 flex items-center justify-between cursor-pointer ${
                   isActive
                     ? "bg-gradient-to-r from-sky-600 to-blue-600 border-sky-400/60 text-white shadow-lg shadow-sky-500/25"
-                    : "bg-slate-800/80 hover:bg-slate-800 border-slate-600/70 hover:border-slate-500 text-slate-100"
+                    : "bg-white dark:bg-slate-800/80 hover:bg-slate-100 dark:hover:bg-slate-800 border-slate-200 dark:border-slate-600/70 hover:border-slate-300 dark:hover:border-slate-500 text-slate-900 dark:text-slate-100 shadow-sm"
                 }`}
               >
                 <div className="flex items-center gap-3.5">
@@ -147,7 +150,7 @@ export default function ServicesGrid() {
                     className={`w-11 h-11 rounded-lg flex items-center justify-center shrink-0 transition-colors ${
                       isActive
                         ? "bg-white/20 text-white border border-white/25"
-                        : "bg-slate-700/80 text-sky-400 border border-slate-600/60"
+                        : "bg-sky-50 dark:bg-slate-700/80 text-sky-600 dark:text-sky-400 border border-sky-100 dark:border-slate-600/60"
                     }`}
                   >
                     <Icon className="w-5 h-5" />
@@ -155,19 +158,25 @@ export default function ServicesGrid() {
                   <div>
                     <div
                       className={`text-xs font-semibold uppercase tracking-wide ${
-                        isActive ? "text-sky-100" : "text-slate-300"
+                        isActive ? "text-sky-100" : "text-slate-500 dark:text-slate-300"
                       }`}
                     >
                       {cat.label}
                     </div>
-                    <div className="text-sm sm:text-base font-bold text-white mt-0.5 leading-snug">
+                    <div
+                      className={`text-sm sm:text-base font-bold mt-0.5 leading-snug ${
+                        isActive ? "text-white" : "text-slate-900 dark:text-white"
+                      }`}
+                    >
                       {cat.name}
                     </div>
                   </div>
                 </div>
                 <div
                   className={`w-2.5 h-2.5 rounded-full shrink-0 ml-2 ${
-                    isActive ? "bg-white shadow-sm shadow-white/60" : "bg-slate-600"
+                    isActive
+                      ? "bg-white shadow-sm shadow-white/60"
+                      : "bg-slate-300 dark:bg-slate-600"
                   }`}
                 />
               </button>
@@ -176,17 +185,17 @@ export default function ServicesGrid() {
         </div>
 
         {/* Active Category High-Contrast Container */}
-        <div className="bg-[#161B26] border border-slate-700/80 rounded-xl overflow-hidden shadow-2xl">
+        <div className="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-700/80 rounded-xl overflow-hidden shadow-xl dark:shadow-2xl">
           {/* Table Header Info */}
-          <div className="p-5 sm:p-7 bg-slate-800/80 border-b border-slate-700/80 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className="p-5 sm:p-7 bg-slate-100/90 dark:bg-slate-800/80 border-b border-slate-200 dark:border-slate-700/80 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
-              <span className="text-xs text-sky-400 uppercase font-bold tracking-wide">
+              <span className="text-xs text-sky-600 dark:text-sky-400 uppercase font-bold tracking-wide">
                 {categories[activeTab].label}
               </span>
-              <h3 className="text-lg sm:text-xl font-bold text-white mt-1">
+              <h3 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white mt-1">
                 {categories[activeTab].name}
               </h3>
-              <p className="text-xs sm:text-sm text-slate-300 mt-1.5 max-w-2xl font-normal leading-relaxed">
+              <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1.5 max-w-2xl font-normal leading-relaxed">
                 {categories[activeTab].desc}
               </p>
             </div>
@@ -197,7 +206,7 @@ export default function ServicesGrid() {
               )}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg font-bold text-xs sm:text-sm uppercase tracking-wide text-white bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-400 hover:to-blue-500 shadow-md shadow-sky-500/20 transition-all shrink-0"
+              className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg font-bold text-xs sm:text-sm uppercase tracking-wide text-white bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-400 hover:to-blue-500 shadow-md shadow-sky-500/20 transition-all shrink-0 whitespace-nowrap"
             >
               <MessageSquare className="w-4 h-4" />
               <span>Nhận báo giá qua Zalo</span>
@@ -205,32 +214,32 @@ export default function ServicesGrid() {
           </div>
 
           {/* Service Rows */}
-          <div className="divide-y divide-slate-700/70">
+          <div className="divide-y divide-slate-200 dark:divide-slate-700/70">
             {categories[activeTab].services.map((item, sIdx) => (
               <div
                 key={sIdx}
-                className="p-5 sm:px-7 sm:py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-slate-800/40 odd:bg-slate-800/60 hover:bg-slate-800 border-l-4 border-l-transparent hover:border-l-sky-500 transition-all duration-200"
+                className="p-5 sm:px-7 sm:py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white odd:bg-slate-50/70 hover:bg-sky-50/60 dark:bg-slate-800/40 dark:odd:bg-slate-800/60 dark:hover:bg-slate-800 border-l-4 border-l-transparent hover:border-l-sky-500 transition-all duration-200"
               >
                 <div className="flex items-start gap-4 max-w-2xl">
-                  <div className="w-7 h-7 rounded-md bg-sky-500/20 border border-sky-500/50 flex items-center justify-center text-sky-400 shrink-0 mt-0.5">
+                  <div className="w-7 h-7 rounded-md bg-sky-50 dark:bg-sky-500/20 border border-sky-200 dark:border-sky-500/50 flex items-center justify-center text-sky-600 dark:text-sky-400 shrink-0 mt-0.5">
                     <Check className="w-4 h-4 stroke-[3]" />
                   </div>
                   <div>
-                    <h4 className="text-base font-semibold text-white">
+                    <h4 className="text-base font-semibold text-slate-900 dark:text-white">
                       {item.name}
                     </h4>
-                    <p className="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed">
+                    <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">
                       {item.scope}
                     </p>
                   </div>
                 </div>
 
-                <div className="flex items-center justify-between sm:justify-end shrink-0 pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-700/60 pl-11 sm:pl-0">
+                <div className="flex items-center justify-between sm:justify-end shrink-0 pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-200 dark:border-slate-700/60 pl-11 sm:pl-0">
                   <div className="flex items-center gap-2 sm:flex-col sm:items-end sm:gap-1.5">
-                    <span className="text-[11px] font-medium uppercase text-slate-400">
+                    <span className="text-[11px] font-medium uppercase text-slate-500 dark:text-slate-400">
                       Áp dụng dòng xe
                     </span>
-                    <span className="bg-sky-950/80 border border-sky-500/40 text-sky-300 px-3 py-1 rounded-full text-xs font-semibold">
+                    <span className="bg-sky-50 dark:bg-sky-950/80 border border-sky-200 dark:border-sky-500/40 text-sky-700 dark:text-sky-300 px-3 py-1 rounded-full text-xs font-semibold whitespace-nowrap">
                       4 • 5 • 7 Chỗ
                     </span>
                   </div>
@@ -240,9 +249,9 @@ export default function ServicesGrid() {
           </div>
 
           {/* Table Bottom Notice */}
-          <div className="p-4 sm:px-7 bg-slate-900/95 border-t border-slate-700/80 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm">
-            <div className="flex items-center gap-2.5 text-slate-300">
-              <Info className="w-4 h-4 text-sky-400 shrink-0" />
+          <div className="p-4 sm:px-7 bg-slate-100/90 dark:bg-slate-900/95 border-t border-slate-200 dark:border-slate-700/80 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm">
+            <div className="flex items-center gap-2.5 text-slate-600 dark:text-slate-300">
+              <Info className="w-4 h-4 text-sky-600 dark:text-sky-400 shrink-0" />
               <span>
                 Áp dụng đầy đủ cho xe 4 chỗ, 5 chỗ, 7 chỗ. Báo giá chi tiết dựa trên kích thước và hiện trạng thực tế của xe.
               </span>
@@ -252,7 +261,7 @@ export default function ServicesGrid() {
               href="https://zalo.me/0869105786"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-sky-400 hover:text-sky-300 hover:underline font-bold text-xs sm:text-sm uppercase tracking-wide shrink-0"
+              className="text-sky-600 dark:text-sky-400 hover:text-sky-500 dark:hover:text-sky-300 hover:underline font-bold text-xs sm:text-sm uppercase tracking-wide shrink-0 whitespace-nowrap"
             >
               Liên hệ Zalo: 0869 105 786 →
             </a>

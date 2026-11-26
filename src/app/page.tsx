@@ -12,35 +12,35 @@ import FloatingContact from "@/components/FloatingContact";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-[#0A0A0C] text-zinc-100 flex flex-col selection:bg-[#0284C7] selection:text-white">
+    <div className="min-h-screen bg-slate-50 text-slate-900 dark:bg-[#090B10] dark:text-slate-100 flex flex-col selection:bg-[#0284C7] selection:text-white transition-colors duration-200">
       {/* Sticky Top Header Navigation */}
       <Navbar />
 
       {/* Main Content Area */}
       <main className="flex-1">
-        {/* 1. Hero Section with Real Workshop Background */}
+        {/* 1. Hero Section */}
         <Hero />
 
-        {/* 2. Authentic Chemical Partners Badges (KCx, E-SHIELD, HG Chemical) */}
+        {/* 2. Brand Partners Banner */}
         <BrandStrip />
 
-        {/* 3. Technical Services Table (Exterior, Interior & Bay, Paint Correction & Protection) */}
+        {/* 3. Services Table */}
         <ServicesGrid />
 
-        {/* 4. 5-Step Process with Real Unsplash Photography */}
+        {/* 4. 5-Step Detailing Process */}
         <DetailingProcess />
 
-        {/* 5. Bento Grid Real-Life Photography Gallery */}
+        {/* 5. Gallery Bento Grid */}
         <Gallery />
 
-        {/* 6. Why Choose HC Auto (4 Core Commitments) */}
+        {/* 6. Why Choose HC Auto */}
         <WhyChooseUs />
 
-        {/* 7. Address, Working Hours & Embedded Google Maps */}
+        {/* 7. Address, Working Hours & Google Maps */}
         <LocationMap />
       </main>
 
-      {/* 8. Professional Studio Footer */}
+      {/* 8. Footer */}
       <Footer />
 
       {/* 9. Fixed Bottom-Right Action Buttons */}
