@@ -10,6 +10,11 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://hcauto.vn"),
+  icons: {
+    icon: "/logo.jpg",
+    apple: "/logo.jpg",
+    shortcut: "/logo.jpg",
+  },
   title: {
     default: "HC Auto Detailing - Chăm Sóc Xe Chuyên Nghiệp | Phúc Yên, Phú Thọ",
     template: "%s | HC Auto Detailing Phúc Yên",

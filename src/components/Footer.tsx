@@ -1,136 +1,124 @@
 import React from "react";
-import {
-  Shield,
-  Phone,
-  Mail,
-  MapPin,
-  Clock,
-  ArrowUp,
-  Award,
-  Sparkles,
-  ExternalLink,
-} from "lucide-react";
+import Image from "next/image";
+import { Phone, Mail, MapPin, Clock, ExternalLink } from "lucide-react";
+import { FacebookIcon } from "./BrandIcons";
 
 export default function Footer() {
   return (
-    <footer className="relative bg-[#070A12] border-t border-slate-800 text-slate-400 text-sm">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-10">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-12">
-          {/* Brand Intro (5 cols) */}
+    <footer className="bg-[#0A0A0C] border-t border-[#27272A] text-zinc-400 text-xs">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-12 pb-10 border-b border-[#27272A]">
+          {/* Logo & Intro (5 cols) */}
           <div className="lg:col-span-5 space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-sky-500 to-blue-600 flex items-center justify-center text-white shadow-lg shadow-sky-500/20">
-                <Shield className="w-5 h-5" />
+              <div className="relative w-12 h-12 rounded-lg overflow-hidden border border-[#27272A] bg-zinc-900 shrink-0">
+                <Image
+                  src="/logo.jpg"
+                  alt="HC Auto Detailing Logo"
+                  fill
+                  sizes="48px"
+                  className="object-cover"
+                />
               </div>
               <div>
-                <span className="text-xl font-black text-white tracking-wider">
+                <span className="text-base font-black tracking-wider text-white uppercase font-sans">
                   HC AUTO DETAILING
                 </span>
-                <span className="block text-xs font-semibold text-sky-400">
+                <span className="block text-[11px] font-mono text-[#0284C7]">
                   Chăm Xe Toàn Diện - Chuẩn Detailing
                 </span>
               </div>
             </div>
 
-            <p className="text-sm text-slate-300 leading-relaxed max-w-md">
-              Trung tâm chăm sóc và làm đẹp xe ô tô chuyên nghiệp tại Phúc Yên, Phú Thọ. Cam kết sử dụng 100% dung dịch và vật tư chính hãng từ các thương hiệu hàng đầu thế giới: Koch-Chemie (Đức), E-SHIELD, HG Chemical.
+            <p className="text-xs text-zinc-400 leading-relaxed max-w-sm font-normal">
+              Trung tâm chăm sóc và phục hồi xe ô tô chuyên sâu tại Phúc Yên, Phú Thọ. Cam kết 100% hóa chất chính hãng Koch-Chemie (Đức), E-SHIELD và HG Chemical.
             </p>
 
-            <div className="pt-2 flex flex-wrap gap-2 text-xs">
-              <span className="px-2.5 py-1 rounded-md bg-slate-800/80 text-sky-400 border border-slate-700/80">
-                Koch-Chemie (Đức)
+            <div className="flex flex-wrap gap-2 text-[11px] font-mono">
+              <span className="px-2 py-0.5 bg-[#141519] border border-[#27272A] text-zinc-300">
+                Koch-Chemie (DE)
               </span>
-              <span className="px-2.5 py-1 rounded-md bg-slate-800/80 text-sky-400 border border-slate-700/80">
-                E-SHIELD
+              <span className="px-2 py-0.5 bg-[#141519] border border-[#27272A] text-zinc-300">
+                E-SHIELD (USA)
               </span>
-              <span className="px-2.5 py-1 rounded-md bg-slate-800/80 text-sky-400 border border-slate-700/80">
+              <span className="px-2 py-0.5 bg-[#141519] border border-[#27272A] text-zinc-300">
                 HG Chemical
               </span>
             </div>
           </div>
 
           {/* Quick Links (3 cols) */}
-          <div className="lg:col-span-3 space-y-3">
-            <h4 className="text-sm font-bold text-white uppercase tracking-wider">
-              Liên Kết Nhanh
+          <div className="lg:col-span-3 space-y-3 font-mono">
+            <h4 className="text-xs font-bold text-white uppercase tracking-wider">
+              Danh Mục Điều Hướng
             </h4>
-            <ul className="space-y-2 text-xs sm:text-sm">
+            <ul className="space-y-1.5 text-xs text-zinc-400">
               <li>
-                <a
-                  href="#dich-vu"
-                  className="hover:text-sky-400 transition-colors inline-block py-0.5"
-                >
-                  • Danh Mục Dịch Vụ
+                <a href="#dich-vu" className="hover:text-white transition-colors">
+                  → Bảng Dịch Vụ Kỹ Thuật
                 </a>
               </li>
               <li>
-                <a
-                  href="#doi-tac"
-                  className="hover:text-sky-400 transition-colors inline-block py-0.5"
-                >
-                  • Đối Tác Hóa Chất Chính Hãng
+                <a href="#doi-tac" className="hover:text-white transition-colors">
+                  → Đối Tác Hóa Chất Chính Hãng
                 </a>
               </li>
               <li>
-                <a
-                  href="#quy-trinh"
-                  className="hover:text-sky-400 transition-colors inline-block py-0.5"
-                >
-                  • Quy Trình 5 Bước Chuẩn
+                <a href="#quy-trinh" className="hover:text-white transition-colors">
+                  → Quy Trình 5 Bước Thi Công
                 </a>
               </li>
               <li>
-                <a
-                  href="#cam-ket"
-                  className="hover:text-sky-400 transition-colors inline-block py-0.5"
-                >
-                  • 4 Cam Kết Vàng Về Chất Lượng
+                <a href="#thu-vien" className="hover:text-white transition-colors">
+                  → Thư Viện Hình Ảnh Thực Tế
                 </a>
               </li>
               <li>
-                <a
-                  href="#lien-he"
-                  className="hover:text-sky-400 transition-colors inline-block py-0.5"
-                >
-                  • Địa Chỉ & Bản Đồ Chỉ Đường
+                <a href="#cam-ket" className="hover:text-white transition-colors">
+                  → 4 Cam Kết Vàng Về Chất Lượng
+                </a>
+              </li>
+              <li>
+                <a href="#lien-he" className="hover:text-white transition-colors">
+                  → Bản Đồ Chỉ Đường & Liên Hệ
                 </a>
               </li>
             </ul>
           </div>
 
-          {/* Contact Summary (4 cols) */}
+          {/* Contact Details (4 cols) */}
           <div className="lg:col-span-4 space-y-3">
-            <h4 className="text-sm font-bold text-white uppercase tracking-wider">
+            <h4 className="text-xs font-bold text-white uppercase tracking-wider font-mono">
               Thông Tin Liên Hệ
             </h4>
-            <ul className="space-y-2.5 text-xs sm:text-sm">
+            <ul className="space-y-2 text-xs">
               <li className="flex items-start gap-2.5">
-                <MapPin className="w-4 h-4 text-sky-400 shrink-0 mt-0.5" />
-                <span className="text-slate-300">
+                <MapPin className="w-4 h-4 text-[#0284C7] shrink-0 mt-0.5" />
+                <span className="text-zinc-300">
                   Đầu đường đôi, Chu Văn An, Tổ 1, Phường Phúc Yên, tỉnh Phú Thọ
                 </span>
               </li>
               <li className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-sky-400 shrink-0" />
+                <Phone className="w-4 h-4 text-[#0284C7] shrink-0" />
                 <a
                   href="tel:0869105786"
-                  className="font-bold text-white hover:text-sky-400 transition-colors"
+                  className="font-bold text-white hover:text-[#0284C7] transition-colors font-mono"
                 >
                   0869 105 786 (Zalo / Hotline)
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
-                <Mail className="w-4 h-4 text-sky-400 shrink-0" />
+                <Mail className="w-4 h-4 text-[#0284C7] shrink-0" />
                 <a
                   href="mailto:hcauto2025@gmail.com"
-                  className="text-slate-300 hover:text-sky-400 transition-colors"
+                  className="text-zinc-300 hover:text-white transition-colors font-mono"
                 >
                   hcauto2025@gmail.com
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
                 <Clock className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span className="text-slate-300">
+                <span className="text-zinc-300">
                   07:30 - 18:30 (Tất cả các ngày trong tuần)
                 </span>
               </li>
@@ -138,29 +126,29 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Bottom Bar */}
-        <div className="mt-12 pt-6 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400 text-center sm:text-left">
+        {/* Bottom Rights */}
+        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-zinc-500 font-mono">
           <div>
-            © 2025 - 2026 <strong className="text-slate-200">HC Auto Detailing</strong>. All rights reserved. Chăm Xe Toàn Diện - Chuẩn Detailing.
+            © 2025 - 2026 HC Auto Detailing Studio. All rights reserved.
           </div>
           <div className="flex items-center gap-4">
             <a
               href="https://www.facebook.com/profile.php?id=61578371908119"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-sky-400 transition-colors flex items-center gap-1"
+              className="hover:text-zinc-300 transition-colors flex items-center gap-1"
             >
-              <span>Fanpage Facebook</span>
+              <span>Facebook Fanpage</span>
               <ExternalLink className="w-3 h-3" />
             </a>
-            <span className="text-slate-700">•</span>
+            <span>•</span>
             <a
               href="https://zalo.me/0869105786"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-sky-400 transition-colors"
+              className="hover:text-zinc-300 transition-colors"
             >
-              Zalo OA: 0869 105 786
+              Zalo: 0869 105 786
             </a>
           </div>
         </div>
